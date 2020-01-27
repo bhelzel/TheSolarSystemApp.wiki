@@ -1,0 +1,1 @@
+The app is build on node.js and will use node fetch to hit the api. The app uses the Solar System Open Data api to get info on all planets and moons in our solar system.
