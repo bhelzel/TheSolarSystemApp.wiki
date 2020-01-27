@@ -1,0 +1,1 @@
+The app is built in vanilla javascript. The app uses the Solar System Open Data api to get info on all planets and moons in our solar system.
