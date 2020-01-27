@@ -1,1 +1,1 @@
-![](https://github.com/bhelzel/OurCelestialNeighborhood/blob/master/JSProjWireframe.pdf)
+![](https://github.com/bhelzel/OurCelestialNeighborhood/blob/master/wireframe.png)
