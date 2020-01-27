@@ -1,0 +1,3 @@
+1. Scrollable nav bar on top that contains icons for the planets and moons. Clicking on an icon will display the planet/moon info.
+2. Show: using the Solar System Open Data api the app will get the info for the selected planet/moon and display it. The app will also display a photo of the p/m and a display of how much an astronaut would weigh in the p/m's gravity.
+3. Another scrollable nav bar that displays all the planets and their relative sizes.
